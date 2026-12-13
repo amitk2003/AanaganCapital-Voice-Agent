@@ -1,0 +1,12 @@
+
+Summary
+The user expressed that they were not interested in promotional calls and requested to be added to the do-not-call list.
+
+Transcription:
+user: Hello? 
+user: Mornika. 
+agent: Namaste [person name 1] ji. Main [person name 2], Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+user: See, I'm not interested in this promotional calls. 
+agent: I understand. Would you like us to stop making calls to this number?
+user: Yes. You just blocked my number. 
+agent: I'll add your number to our do-not-call list. Thank you. Goodbye.

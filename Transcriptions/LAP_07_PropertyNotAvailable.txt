@@ -1,0 +1,24 @@
+Summary:
+The agent informed [person name 1] about a pre-approved Loan Against Property offer. After determining the property is industrial, jointly owned, and the original documents are lost, the agent informed the user they are ineligible.
+
+
+
+Call Transcription:
+user: Hello. 
+agent: Namaste [person name 1] ji. Main Monika, Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+user: (unintelligible audio)
+agent: Sorry, I didn't quite catch that. Could you please repeat that?
+user: (unintelligible audio)
+agent: I'm sorry, I'm still having a bit of trouble hearing you. Could you please repeat that?
+user: Yes. I am [person name 1]. 
+agent: Great. I'm calling because you have a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Do I have your permission to share more details?
+user: Yes. You can just explain me what exactly it is. 
+agent: So, basically, it's a loan where you can get funds by using your property as collateral. To see if you're eligible, I'll need to ask a few quick questions. First, is the property you're looking to get a loan against residential, commercial, or industrial?
+user: Actually, uh, it's a business industrial. It's industrial property. 
+agent: Got it. Is this property solely owned by you, or is it jointly owned with family members or partners?
+user: Uh, it's jointly owned by me and my friend. 
+agent: Got it. Do you have the original property documents, like the original registry or sale deed, available?
+user: Actually previously I had this Original Documents but currently, it is lost. I don't have it. 
+agent: I'm sorry to hear that. Ji, aapki information share karne ke liye dhanyavaad. Filhaal aapki requirement is specific LAP offer ke eligibility criteria se match nahi kar 
+user: (unintelligible audio)
+agent: rahi hai. Thank you for your time. Goodbye.

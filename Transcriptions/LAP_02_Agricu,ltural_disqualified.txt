@@ -1,0 +1,33 @@
+Summary
+The agent informed [person name 1] about a pre-approved Loan Against Property offer. The user stated the property is agricultural, which is not eligible for the offer, and the agent ended the call.
+
+Call Transcription:
+I myself, [person name 1]. 
+Agent
+·
+0:03
+Namaste [person name 2] ji. Main [person name 3], Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 2] ji se ho rahi hai?
+Caller
+·
+0:15
+Yes, but can you speak in English? 
+Agent
+·
+0:18
+Sure, I can speak in English. I'm calling because you have a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Do I have your permission to share more details?
+Caller
+·
+0:30
+Yes. You can just go for it. 
+Agent
+·
+0:35
+Great. First, is the property you're looking to get a loan against residential, commercial, or industrial?
+Caller
+·
+0:45
+Actually, it it is agricultural property. 
+Agent
+·
+0:50
+I see. Thank you for sharing that information. Unfortunately, your requirement doesn't match the eligibility criteria for this specific loan offer. Thanks for your time. Goodbye.

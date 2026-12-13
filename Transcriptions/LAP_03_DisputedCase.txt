@@ -1,0 +1,51 @@
+Summary:
+The agent informed [person name 1] about a pre-approved loan offer of up to ₹75 lakh. The user stated the property is residential and jointly owned, but mentioned an ongoing court case. The agent advised that a senior loan expert would need to review the ownership documents due to the dispute.
+Call Transcriptions:
+Caller
+·
+0:01
+Hi. 
+Agent
+·
+0:03
+Namaste [person name 1] ji. Main [person name 2], Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+Caller
+·
+0:16
+Yes. 
+Agent
+·
+0:18
+Ji, thank you. Aapke liye Anagan Capital se seventy-five lakh tak ka ek pre-approved Loan Against Property offer hai. Kya main aapko iske baare mein aur details bata sakti hoon?
+Caller
+·
+0:33
+Yes. Go for it. 
+Agent
+·
+0:35
+Great. Sabse pehle, aap jis property par loan lena chahte hain, woh Residential, Commercial ya Industrial property hai?
+Caller
+·
+0:46
+It's residential. 
+Agent
+·
+0:48
+Ji, noted. Is property ke sole owner aap hain, ya yeh family members ya partners ke saath jointly owned hai?
+Caller
+·
+0:58
+No. It's jointly owned between me and my brother. 
+Agent
+·
+1:03
+Ji, noted. Kya aapke paas property ke original documents, jaise original registry ya sale deed, available hain?
+Caller
+·
+1:16
+Available, but, uh, currently, case is ongoing on in the court. 
+Agent
+·
+1:25
+Ji, samajh gayi. Aapki property ko lekar court mein case chal raha hai. Since there is an ongoing dispute regarding property ownership, our senior loan expert will need to review and verify the ownership documents before we can determine your eligibility. Is case mein senior loan expert verification zaroori hai. Woh aapko further guidance denge. Dhanyavaad.

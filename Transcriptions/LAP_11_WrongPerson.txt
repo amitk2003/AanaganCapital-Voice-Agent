@@ -1,0 +1,10 @@
+Summary:
+The agent called [person name 1], but the person who answered stated they were not [person name 1] and that [person name 1] was unavailable. The call ended without any information gathered.
+
+Call Transcription:
+user: Hello, 
+agent: Namaste [person name 1] ji. Main [person name 2], Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+user: Sorry, but, uh, I'm not [person name 1]. You have called to wrong person. 
+agent: Oh, I see. Is [person name 1] ji available?
+user: Currently, he's not available. He went to office for some 
+agent: No problem. Thank you for your time. Goodbye.

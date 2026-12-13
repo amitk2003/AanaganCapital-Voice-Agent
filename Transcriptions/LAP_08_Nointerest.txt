@@ -1,0 +1,16 @@
+
+The user, [person name 1], expressed that he is not interested in the Loan Against Property offer, describing it as ridiculous. The agent acknowledged this and ended the call.
+
+Call transcription:
+user: Hello. 
+agent: Namaste [person name 1] ji. Main [person name 2], Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+user: Voice is not clear. Could you speak in English? 
+agent: Sure, I can speak in English. I'm [person name 2], an AI voice advisor from Anagan Capital. Am I speaking with [person name 1] ji?
+user: First of all, let me tell where what Aangan Capital is. 
+agent: Go ahead.
+user: Like, Aangan Capital is offering Loan But why should rely on it? Is there any other factor to rely on it? 
+agent: Well, we're a professional financial services firm, and the reason I'm calling is that you have a pre-approved offer. But before I get into the details, I just need to verify if I'm speaking with [person name 1] ji?
+user: Yes. I am [person name 1]. But why you are offering this loan? Because I know. 
+agent: Well, you've got a pre-approved offer for a Loan Against Property for up to seventy-five lakh rupees. Would it be okay if I ask a few quick questions to see if you're eligible?
+user: First of all, I don't like this kind of loan and all. It's ridiculous for me. So I'm really not interested in it. 
+agent: No problem at all. Thank you for your time. Goodbye.

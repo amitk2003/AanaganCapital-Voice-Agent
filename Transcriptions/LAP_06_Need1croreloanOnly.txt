@@ -1,0 +1,20 @@
+summary:
+The agent informed [person name 1] about a pre-approved Loan Against Property offer of up to ₹75 lakh. The user requested ₹1 crore and declined the maximum offer of ₹75 lakh, resulting in the agent ending the call due to eligibility mismatch.
+
+Call transcription:
+user: Hello. 
+agent: Namaste [person name 1] ji. Main Monika, Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+user: I request you to in English. And, yes, I'm [person name 2]. 
+agent: Great. I'm calling because you have a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Do I have your permission to share more details?
+user: Yes. You can just go for it. 
+agent: First, is the property you want the loan against a residential, commercial, or industrial property? 
+user: Its commercial property. 
+agent: Got it. Are you the sole owner of this property, or is it jointly owned with family members or partners?
+user: Actually, it's owned by partners. 
+agent: Got it. Do you have the original property documents, like the original registry or sale deed, available?
+user: Yes. I have it. 
+agent: Perfect. Approximately how much of a loan against property are you looking for?
+user: Actually, I want a loan of one crore. 
+agent: I see. Under this offer, the maximum loan available is seventy-five lakh rupees. Would you like to proceed with that amount?
+user: No. I am not ready with the Seventy Five Lakh. I need one lakh, uh, one crore because it's very urgent. 
+agent: I understand. Since your requirement doesn't match the eligibility criteria for this specific offer, we won't be able to proceed. Thank you for sharing the details. Goodbye.

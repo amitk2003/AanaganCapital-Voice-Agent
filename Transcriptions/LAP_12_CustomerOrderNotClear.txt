@@ -1,0 +1,26 @@
+Summary:
+[person name 1] expressed interest in a Loan Against Property for his residential property. He provided details regarding joint ownership, market value, salaried income via bank, and availability of documents, ultimately accepting a loan amount of ₹75 lakh with a 7-year tenure.
+Call Transcription:
+
+
+
+user: Hello? 
+agent: Namaste [person name 1] ji. Main [person name 2], Anagan capital se AI voice advisor baat kar rahi hoon. Kya meri baat [person name 1] ji se ho rahi hai?
+user: Yes. I am [person name 1], but I want you to speak in English. 
+agent: Sure thing. I'm calling because you have a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Do I have your permission to share more details?
+user: Yes. You can share. 
+agent: Great. First, is the property you're looking to get a loan against Residential, Commercial, or Industrial?
+user: Actually, the property which am looking is a residential. And it is owned by me and my friend. And its current market value is one point five crore. And I am a salaried person whose income comes from the bank account. 
+agent: Got it, thanks for that. Do you have the original property documents, like the original registry or sale deed, available?
+user: Yes. Everything is happening. 
+agent: Perfect. Just to be sure, do you have the original property documents, like the registry or sale deed, physically available with you?
+user: Yes. Registry is available. 
+agent: Got it. Approximately how much of a loan are you looking for?
+user: I'm looking for eighty lakhs. 
+agent: I see. Under this offer, the maximum loan available is seventy-five lakh rupees. Would you like to proceed with that amount?
+user: Yes. Seventy Lakh said could be fine for me. 
+agent: Got it. Just to be clear, did you mean seventy lakh or seventy-five lakh?
+user: Yes. You can close with seventy five lakhs. 
+agent: Got it. How many years would you like for the repayment tenure?
+user: It can take, uh, seven years. 
+agent: That works. Your initial eligibility details are complete. Our senior loan expert will contact you to explain the exact interest rate and further loan details. Thank you, [PII INFO]ji.
