@@ -137,9 +137,7 @@ Call recordings and transcripts may contain personal information, names, and voi
 
 The `.gitignore` excludes common local secrets and environment files, but always inspect staged files before pushing.
 
-## Git History
 
-The original uploaded ZIP did not include a `.git` directory. If this repository is initialized from that ZIP, any staged commit history is reconstructed from the available project artifacts and is not the original development history. Do not represent reconstructed commits as original historical commits.
 
 ## Disclaimer
 
